@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlueBerry Tech</title>
+
+<style>
+:root{
+  --bg:#05070a;           
+  --card:#0b0f14;         
+  --gold:#d4af37;         
+  --gold-soft:#f1d27a;    
+  --blue:#00c6ff;         
+  --text:#e8e8e8;         
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(1200px 600px at 20% 0%, #0b1320 0%, var(--bg) 60%), var(--bg);
+  color:var(--text);
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 22px;
+  border-bottom:1px solid rgba(212,175,55,.35);
+  position:sticky; top:0; backdrop-filter: blur(6px);
+  background:rgba(5,7,10,.6);
+  z-index:10;
+}
+
+.brand{
+  display:flex; align-items:center; gap:12px;
+}
+
+.logo-box{
+  width:42px; height:42px; border-radius:10px;
+  border:1px solid var(--gold);
+  display:flex; align-items:center; justify-content:center;
+  color:var(--gold);
+  font-weight:800;
+}
+
+.logo-text{
+  font-weight:700; letter-spacing:.5px;
+  color:var(--gold);
+}
+
+nav a{
+  color:var(--text);
+  margin:0 10px;
+  text-decoration:none;
+  font-size:14px;
+}
+
+nav a:hover{ color:var(--gold); }
+
+
+.hero{
+  text-align:center;
+  padding:90px 20px 70px;
+}
+
+.hero h1{
+  font-size:44px;
+  margin:0 0 10px;
+  color:var(--gold);
+  text-shadow:0 0 12px rgba(212,175,55,.35);
+}
+
+.hero p{ color:#bfc7d5 }
+
+.cta-row{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+
+.btn{
+  border:none;
+  padding:12px 22px;
+  border-radius:26px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.btn-gold{ background:linear-gradient(90deg,var(--gold),var(--gold-soft)); color:#111; }
+.btn-outline{ background:transparent; border:1px solid var(--gold); color:var(--gold); }
+
+.btn:hover{ transform:translateY(-2px); }
+
+.section{
+  padding:60px 22px;
+}
+
+.section h2{
+  color:var(--gold);
+  margin-bottom:20px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:14px;
+  border:1px solid rgba(212,175,55,.25);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 0 20px rgba(212,175,55,.2);
+}
+
+.download{
+  text-align:center;
+  padding:70px 20px;
+  background:linear-gradient(180deg, transparent, #070b12);
+}
+
+.download h2{ color:var(--gold); }
+
+.contact p{ margin:6px 0 }
+
+footer{
+  text-align:center;
+  padding:20px;
+  border-top:1px solid rgba(212,175,55,.3);
+  color:#9aa3b2;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+  
+    <IMG src="PSD PHOTOSHOP Mar 15, 2026, 05_38_39 PM.png" width="80" height="80">
+    <div class="logo-text">BlueBerry Tech</div>
+  </div>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Smart IT Solutions & Device Repair</h1>
+  <p>Reliable • Fast • Professional Technology Services</p>
+
+  <div class="cta-row">
+    <button class="btn btn-gold" onclick="alert('Booking system coming next')">Book Repair</button>
+    <button class="btn btn-outline" onclick="window.open('https://wa.me/256748937251')">WhatsApp Support</button>
+  </div>
+</div>
+
+<div class="section" id="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">Laptop and Computer Repair & Maintenance</div>
+    <div class="card">Software Installation & System Upgrades</div>
+    <div class="card">Virus Removal & Security</div>
+    <div class="card">Networking & IT Setup</div>
+    <div class="card">Configuration & Troubleshooting</div>
+    <div class="card">Printer, Scanner  & Peripheral Device Repair</div>
+    <div class="card">IT Consultancy and Technical Support</div>
+    <div class="card">On-site and Remort IT Support</div>
+    <div class="card">IT Home Services</div>
+  </div>
+</div>
+ 
+<div class="section" id="Contracts and Partnerships">
+  <h2>Contracts and Partnerships</h2>
+  <p><strong>BlueBerry Tech</strong> works under flexible and reliable IT service contracts with:</p>
+  <div class="cards">
+    <div class="card">Schools and Education Institutions</div>
+    <div class="card">Companies and Business Organization</div>
+    <div class="card">Institutions that require a dedicated IT technical team</div>
+  </div>
+</div>
+<p>We also provide fast-response IT home services for individuals who need professional technical assistance at their location.</p>
+
+<div class="section" id="about">
+  <h2>About BlueBerry Tech</h2>
+  <p>BlueBerry Tech is a proffessional IT reapair and maintenance company based in Kampala, Uganda. We provide reliable and affordable IT solutions to individuals, schools, institutions and companies across the country.
+
+<P><strong>Managing Director:</strong> MASABA ABEL</p>
+</div>
+
+<div class="download">
+  <h2>Download Our App</h2>
+  <p>Access our services faster using the BlueBerry Tech mobile app.</p>
+
+  <button class="btn btn-gold" onclick="window.open('https://wa.me/256748937251')">
+    Download App
+  </button>
+</div>
+
+<div class="section contact" id="contact">
+  <h2>Contact Us</h2>
+  <p>Phone: 0748937251 / 0776577967</p>
+  <p>Email: masabaabel469@gmail.com</p>
+
+  <button class="btn btn-outline" onclick="window.open('https://wa.me/256748937251')">
+    Chat on WhatsApp
+  </button>
+</div>
+
+<footer>
+  © 2026 BlueBerry Tech | All Rights Reserved
+</footer>
+
+</body>
+</html>
